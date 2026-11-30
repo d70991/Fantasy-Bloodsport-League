@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "leagueName": "Fantasy Bloodsport League",
-  "updatedAt": "2026-11-30T03:51:02.474Z",
+  "updatedAt": "2026-11-30T07:32:22.159Z",
   "currentWeek": 12,
   "regularSeasonWeeks": 14,
   "playoffTeamCount": 8,
@@ -1331,7 +1331,7 @@
       },
       "away": {
         "teamId": 9,
-        "score": 137
+        "score": 135
       },
       "winner": null,
       "playoff": false,
@@ -1355,7 +1355,7 @@
       "week": 12,
       "home": {
         "teamId": 23,
-        "score": 161.5
+        "score": 165
       },
       "away": {
         "teamId": 1,
