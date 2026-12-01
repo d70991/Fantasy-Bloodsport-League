@@ -4585,6 +4585,417 @@
           "winner": "Tomfootballteam"
         }
       ]
+    },
+    "12": {
+      "week": 12,
+      "generatedAt": "2026-12-01T15:27:09.740Z",
+      "model": "claude-opus-5-5",
+      "episodeTitle": "Sixty Burger in a Loss, Thirty Bucks in the Trash",
+      "teaser": "Jahmyr Gibbs drops 60.5 and still loses, Heavy Gewts bench their way out of a win, and GetBackGang falls to 1-10.",
+      "segments": [
+        {
+          "id": "cold_open",
+          "title": "Sixty Point Six-Feet Under",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "WELCOME TO BLOODSPORT CENTER! Week 12, and Jahmyr Gibbs just put up SIXTY POINT FIVE for Yall suck! Sixty! I need a minute!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Take your minute. Yall suck still lost by 39."
+            },
+            {
+              "speaker": "mike",
+              "text": "How?! How do you get sixty from one guy and lose by thirty-nine?!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "You run into Team epps dropping 175, the highest score of the week. Six straight wins now."
+            },
+            {
+              "speaker": "mike",
+              "text": "Plus Heavy Gewts left 30 points on the bench and lost by 14, and Say whatttt got taken apart by a 3-8 team. We got CARNAGE, people!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "We have spreadsheets, Mike. Let's go."
+            }
+          ]
+        },
+        {
+          "id": "around_the_league",
+          "title": "Around the League",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Team epps 175, Yall suck 136! Javonte Williams with 47, Dak Prescott with 39.5. Team epps leads the all-time series 5-3!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Team Ayers 120, The GOAT 79.5. Low score of the week belongs to The GOAT, now 3-9. Team Ayers leads the series 5-2."
+            },
+            {
+              "speaker": "mike",
+              "text": "The Conqueror 135, GetBackGang 81.5! A 53.5-point mugging. We'll get to the crime scene."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Team Nelson 153.5, Heavy Gewts 139.5. Chuba Hubbard went for 55, and Team Nelson moves to 11-1."
+            },
+            {
+              "speaker": "mike",
+              "text": "phillip's Perfect Team 165, Lorde Commish 134.5! Caleb Williams with 47.5 on the Commish! phillip's is now 2-0 all-time against the man in charge!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Tomfootballteam 168.5, Lul Daddy 144. Bryce Young had 39. Tomfootballteam is 3-0 all-time in this one."
+            },
+            {
+              "speaker": "mike",
+              "text": "And Northeast Winners 163, Say whatttt 116! DeVonta Smith 43.5! The 3-8 team beat the 9-2 team by 47! Series now tied 4-4!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Moravia RD MMG had the bye. Undefeated this week, technically."
+            }
+          ]
+        },
+        {
+          "id": "game_of_the_week",
+          "title": "Nail-Biter: Nelson Survives",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Game of the week! Team Nelson over Heavy Gewts, 153.5 to 139.5. Fourteen points, closest game of the week!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Chuba Hubbard 55, Kirk Cousins 23.5, Derrick Henry 18.5. That was the Nelson side."
+            },
+            {
+              "speaker": "mike",
+              "text": "And Heavy Gewts fought! Jonathan Taylor 42, Tyler Allgeier 26! They had it in 'em!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "They had it on the bench. Steelers D/ST scored 26 sitting down. The Buccaneers D/ST they started scored negative 4."
+            },
+            {
+              "speaker": "mike",
+              "text": "That's a thirty-point swing in a fourteen-point game! Play the right defense and Heavy Gewts win by sixteen!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "In fairness, Team Nelson also benched the wrong defense. Jets D/ST 14 on the pine, Jaguars D/ST 1 in the lineup. They just had 55 from Hubbard to cover it."
+            },
+            {
+              "speaker": "mike",
+              "text": "Team Nelson leads this series 7-2. Even their mistakes win!"
+            }
+          ]
+        },
+        {
+          "id": "beatdown",
+          "title": "Beatdown: GetBackGang Gets Got",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Viewer discretion advised. The Conqueror 135, GetBackGang 81.5. A 53.5-point beatdown, biggest margin of the week!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "D'Andre Swift 29.5, Zay Flowers 24.5, Jayden Daniels 19.5. Professional work."
+            },
+            {
+              "speaker": "mike",
+              "text": "Now the GetBackGang lineup. Brock Bowers at tight end: ZERO. A goose egg!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Courtland Sutton started and scored 0.5. Emeka Egbuka sat on the bench and scored 16.5."
+            },
+            {
+              "speaker": "mike",
+              "text": "The bench had 77.5 points! The bench almost outscored the starters!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "The best player in the lineup was Trevor Lawrence at 33.5. Third-best was the kicker, Chris Boswell, at 10."
+            },
+            {
+              "speaker": "mike",
+              "text": "When your kicker is your number three option, you're not a fantasy team, you're a cry for help. GetBackGang is 1-10, losers of five straight!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "The Conqueror leads the series 4-2. GetBackGang still hasn't gotten back."
+            }
+          ]
+        },
+        {
+          "id": "player_of_the_week",
+          "title": "Player of the Week: Gibbs Goes Off",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Player of the week, and it ain't close! Jahmyr Gibbs, 60.5 points for Yall suck! Sixty! Call him the Sixty-Point Sermon!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Joe Burrow added 30.5 and Emmett Johnson 25.5. Yall suck still scored 136 and lost by 39."
+            },
+            {
+              "speaker": "mike",
+              "text": "That's the most heartbreaking sixty I've ever seen. He did everything but play defense."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Speaking of defense, they started Texans D/ST for zero and benched Bengals D/ST for seven. Not the reason they lost, but it didn't help."
+            },
+            {
+              "speaker": "mike",
+              "text": "And the dud of the week goes to Buccaneers D/ST! Negative four for Heavy Gewts!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "A defense that takes points away from its own manager. That's not a defense, that's a tax."
+            }
+          ]
+        },
+        {
+          "id": "bench_blunder",
+          "title": "Bench Blunder: Wrong Defense, Wrong Week",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Bench Blunder of the week, and we already showed you the tape. Heavy Gewts!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Benched Steelers D/ST for 26. Started Buccaneers D/ST for negative 4. Thirty points lost, the most of anyone this week."
+            },
+            {
+              "speaker": "mike",
+              "text": "They lost by fourteen! FOURTEEN! That's not a blunder, that's self-sabotage with a lineup lock!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Heavy Gewts had 83 bench points total. They're 4-7 and on a three-game skid."
+            },
+            {
+              "speaker": "mike",
+              "text": "Honorable mention to The GOAT, who started Josh Allen for 7 and benched Baker Mayfield for 29!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Twenty-two points lost. They lost by 40.5, so even Baker couldn't save them. That's a different kind of sad."
+            }
+          ]
+        },
+        {
+          "id": "standings_check",
+          "title": "Standings Check: Two Weeks Left",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Two weeks left in the regular season, eight playoff spots! Team Nelson sits at 11-1, five straight wins, 1905 points, the most in the league. They're the final boss!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Say whatttt is second at 9-2, but they rank seventh in points for. That 47-point loss might be the record catching up."
+            },
+            {
+              "speaker": "mike",
+              "text": "Team epps! Six straight! 8-3 with the second-most points in the league! Tomfootballteam right there at 8-3 too, three in a row!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Yall suck and Moravia RD MMG are 7-4, then phillip's Perfect Team at 6-5."
+            },
+            {
+              "speaker": "mike",
+              "text": "And the bubble! The Conqueror and Team Ayers both 5-6, fighting for that eighth seat!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "The Conqueror is third in points for. Team Ayers is thirteenth. Same record, very different vibes."
+            },
+            {
+              "speaker": "mike",
+              "text": "Now the race nobody wants to win. GetBackGang, 1-10, fewest points in the league at 1204!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Two games behind Lul Daddy and Northeast Winners at 3-8, and The GOAT at 3-9. The last-place punishment is getting very real for GetBackGang."
+            }
+          ]
+        },
+        {
+          "id": "next_week",
+          "title": "Next Week: The Upset Bounty",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Next week's must-watch: Say whatttt, 9-2, heads to GetBackGang, 1-10. Easy win, right?"
+            },
+            {
+              "speaker": "tasha",
+              "text": "GetBackGang leads the all-time series 2-0."
+            },
+            {
+              "speaker": "mike",
+              "text": "Two and OH?! The worst team in the league owns the number-two seed?! That's a trap game with a neon sign!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Say whatttt just lost to a 3-8 team. GetBackGang needs wins badly to escape the basement. Do the math."
+            },
+            {
+              "speaker": "mike",
+              "text": "Also watch Lorde Commish at Northeast Winners. 4-8 versus 3-8, and Northeast leads the series 5-2!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "The Commish makes the rules. He might want to make a few lineup decisions too."
+            }
+          ]
+        },
+        {
+          "id": "sign_off",
+          "title": "Sign Off",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "That's the show! Set your lineups, check your defenses, and Heavy Gewts, I'm begging you, look at the bench. I'm Big Mike Malone!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "And I'm Tasha Reid. GetBackGang, you're 2-0 against Say whatttt. It's the only stat you've got, so enjoy it. Goodnight."
+            }
+          ]
+        }
+      ],
+      "awards": {
+        "playerOfTheWeek": {
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "points": 60.5,
+          "team": "Yall suck"
+        },
+        "highScore": {
+          "team": "Team epps",
+          "score": 175
+        },
+        "lowScore": {
+          "team": "The GOAT",
+          "score": 79.5
+        },
+        "beatdown": {
+          "winner": "The Conqueror",
+          "loser": "GetBackGang",
+          "margin": 53.5
+        },
+        "nailBiter": {
+          "winner": "Team Nelson",
+          "loser": "Heavy Gewts",
+          "margin": 14
+        },
+        "benchBlunder": {
+          "team": "Heavy Gewts",
+          "benched": "Steelers D/ST",
+          "benchedPoints": 26,
+          "started": "Buccaneers D/ST",
+          "startedPoints": -4,
+          "position": "D/ST",
+          "pointsLost": 30
+        },
+        "dudOfTheWeek": {
+          "team": "Heavy Gewts",
+          "name": "Buccaneers D/ST",
+          "position": "D/ST",
+          "points": -4
+        }
+      },
+      "scores": [
+        {
+          "away": {
+            "team": "Yall suck",
+            "score": 136
+          },
+          "home": {
+            "team": "Team epps",
+            "score": 175
+          },
+          "winner": "Team epps"
+        },
+        {
+          "away": {
+            "team": "Team Ayers",
+            "score": 120
+          },
+          "home": {
+            "team": "The GOAT",
+            "score": 79.5
+          },
+          "winner": "Team Ayers"
+        },
+        {
+          "away": {
+            "team": "The Conqueror",
+            "score": 135
+          },
+          "home": {
+            "team": "GetBackGang",
+            "score": 81.5
+          },
+          "winner": "The Conqueror"
+        },
+        {
+          "away": {
+            "team": "Heavy Gewts",
+            "score": 139.5
+          },
+          "home": {
+            "team": "Team Nelson",
+            "score": 153.5
+          },
+          "winner": "Team Nelson"
+        },
+        {
+          "away": {
+            "team": "Lorde Commish",
+            "score": 134.5
+          },
+          "home": {
+            "team": "phillip's Perfect Team",
+            "score": 165
+          },
+          "winner": "phillip's Perfect Team"
+        },
+        {
+          "away": {
+            "team": "Lul Daddy",
+            "score": 144
+          },
+          "home": {
+            "team": "Tomfootballteam",
+            "score": 168.5
+          },
+          "winner": "Tomfootballteam"
+        },
+        {
+          "away": {
+            "team": "Northeast Winners",
+            "score": 163
+          },
+          "home": {
+            "team": "Say whatttt",
+            "score": 116
+          },
+          "winner": "Northeast Winners"
+        }
+      ]
     }
   }
 }
