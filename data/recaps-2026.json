@@ -4996,6 +4996,409 @@
           "winner": "Northeast Winners"
         }
       ]
+    },
+    "13": {
+      "week": 13,
+      "generatedAt": "2026-12-08T10:35:35.797Z",
+      "model": "claude-opus-5-5",
+      "episodeTitle": "Dead Even, Dead Wrong: The 88.5 Standoff",
+      "teaser": "A zero-point margin, an 82.5-point commissioner mugging, and Christian McCaffrey watching from the bench. Week 13 had everything except good lineup decisions.",
+      "segments": [
+        {
+          "id": "cold_open",
+          "title": "Zero. Point. Zero.",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Welcome to Bloodsport Center, I'm Big Mike Malone, and I have NEVER been more emotionally confused! Yall suck and The Conqueror both put up 88.5. The margin was ZERO!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "I'm Tasha Reid. And to be clear, 88.5 was also the lowest score of the week. They didn't tie in a shootout. They tied at the bottom of the barrel."
+            },
+            {
+              "speaker": "mike",
+              "text": "Don't ruin this for me, Tasha! Yall suck walks away with the W and The Conqueror walks away with a 5-7 record and a thousand-yard stare!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Meanwhile, Lorde Commish posted 179.5, the high score of the week, and beat Northeast Winners by 82.5. The commissioner is 5-8. Nobody tell him it's too late."
+            },
+            {
+              "speaker": "mike",
+              "text": "Too late? Too late is a state of mind! Let's get around the league!"
+            }
+          ]
+        },
+        {
+          "id": "around_the_league",
+          "title": "Around the League",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "We start with the tie that wasn't a tie! Yall suck 88.5, The Conqueror 88.5, and Yall suck gets the win. Yall suck now leads that series 4-2."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Lorde Commish 179.5, Northeast Winners 97. Northeast Winners still leads the all-time series 5-3, which is the only good news they got all week."
+            },
+            {
+              "speaker": "mike",
+              "text": "Tomfootballteam drops 172.5 on phillip's Perfect Team's 129.5! That's a 43-point win and four straight for Tomfootballteam. Call 'em the Tom Train!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Team epps over Lul Daddy, 126.5 to 114.5. That's seven straight wins for Team epps and three straight losses for Lul Daddy."
+            },
+            {
+              "speaker": "mike",
+              "text": "Team Ayers takes down Heavy Gewts 153.5 to 138.5! Ayers leads that series 6-2, and the Gewts have now dropped four in a row."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Say whatttt beats GetBackGang 136 to 90.5. GetBackGang is 1-11 with six straight losses, and they scored exactly zero bench points. Nobody on that roster is getting left out, because there's no one to leave out."
+            },
+            {
+              "speaker": "mike",
+              "text": "And Team Nelson rolls Moravia RD MMG 146 to 122.5! Kirk Cousins with 48.5! Nelson is 12-1, six straight, leads that series 6-1, and is basically renting space in everybody's head."
+            },
+            {
+              "speaker": "tasha",
+              "text": "The GOAT was on bye. Statistically, its best week in a while."
+            }
+          ]
+        },
+        {
+          "id": "game_of_the_week",
+          "title": "Game of the Week: Dead Heat",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Game of the Week, and it's the closest game you will EVER see. Yall suck 88.5, The Conqueror 88.5, margin of zero, and Yall suck gets the W!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Our data has the margin at zero and Yall suck credited with the win. How exactly the books broke that tie, we don't have. So we're not going to make it up."
+            },
+            {
+              "speaker": "mike",
+              "text": "Then let's talk about what we DO know! Jahmyr Gibbs with 29, Joe Burrow with 21.5, Jason Myers with 12 for Yall suck. Kenneth Walker III with 27.5 and Jaylen Warren with 18.5 for The Conqueror!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "And Ka'imi Fairbairn with negative one. A kicker took a point off the board in a game decided by nothing."
+            },
+            {
+              "speaker": "mike",
+              "text": "NEGATIVE ONE! In a TIE! That's not a kicker, that's a double agent!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "It gets worse. The Conqueror benched Quentin Lake's 9.5 to start Jordyn Brooks, who scored 5. That's 4.5 points sitting on the bench in a game where any single point would have flipped it."
+            },
+            {
+              "speaker": "mike",
+              "text": "And Yall suck is not innocent here! Mason Rudolph scored 31 on the bench while Burrow started with 21.5. Tee Higgins put up a zero!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "So both managers left points on the table, and one of them got bailed out by the result. Yall suck is 8-4. The Conqueror is 5-7 with the fifth-most points in the league."
+            }
+          ]
+        },
+        {
+          "id": "beatdown",
+          "title": "Beatdown: The Commish Strikes",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Ladies and gentlemen, the commissioner has entered the building, and he brought a FOLDING CHAIR! Lorde Commish 179.5, Northeast Winners 97! An 82.5-point MUGGING!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Jordan Love with 44, Zach Charbonnet with 36.5, Jonah Coleman with 24.5. Lorde Commish's worst starter was Alex Singleton with 4, which is still more than one of Northeast Winners' running backs."
+            },
+            {
+              "speaker": "mike",
+              "text": "Because Cam Skattebo put up a ZERO! A goose egg! In the starting lineup!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Kedon Slovis threw up 43 for Northeast Winners and it didn't matter. The rest of the lineup treated his performance like a group project he did alone."
+            },
+            {
+              "speaker": "mike",
+              "text": "And 64.5 points rotting on the bench! Northeast Winners, you didn't lose this game, you SUBMITTED it!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Fair to the Northeast Winners, they still lead the series 5-3. They'll want to stop counting after this week, though."
+            }
+          ]
+        },
+        {
+          "id": "player_of_the_week",
+          "title": "Player of the Week: Brock Party",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Player of the Week! Brock Purdy! FIFTY-FOUR POINTS for Tomfootballteam! I'm calling him Brock 'n' Roll and nobody can stop me!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Fifty-four is the top individual score in our data this week. Bucky Irving added 34 and Rome Odunze 29.5. Tomfootballteam is 9-3 and third in points for."
+            },
+            {
+              "speaker": "mike",
+              "text": "The Tom Train just keeps chugging! Four straight!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Small asterisk: Tomfootballteam started Cam Little at kicker for 2 while Wil Lutz scored 14 on the bench. Even the Player of the Week's team can mess up a kicker decision."
+            },
+            {
+              "speaker": "mike",
+              "text": "Now the flip side. Dud of the Week, Commanders D/ST, NEGATIVE TWO for phillip's Perfect Team! The perfect team, with a defense that scored for the OTHER guy!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "'Perfect' is doing a lot of work in that team name. They're 6-6."
+            }
+          ]
+        },
+        {
+          "id": "bench_blunder",
+          "title": "Bench Blunder: CMC on the Couch",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Bench Blunder of the Week, and I need everyone to sit down for this one. Just like Christian McCaffrey did. ALL. GAME."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Northeast Winners benched McCaffrey, who scored 29.5, and started Cam Skattebo, who scored 0. That's 29.5 points lost, the biggest blunder in the league this week."
+            },
+            {
+              "speaker": "mike",
+              "text": "You had Christian McCaffrey and you said 'not today'? That's like owning a Ferrari and taking the bus!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "To be fair, even with McCaffrey in, they'd have scored 126.5 and still lost by 53. So the blunder didn't cost them the game. It just cost them their dignity."
+            },
+            {
+              "speaker": "mike",
+              "text": "Honorable mentions! phillip's Perfect Team sat Carnell Tate's 31 for Malik Nabers' 3.5. Moravia RD MMG sat Reggie Virgil's 28 for Luther Burden III's 5.5!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "And Team Ayers left Cam Ward on the bench with 49.5, the biggest bench score in our data, while starting Jared Goff for 32.5. They still won. Some people get away with everything."
+            }
+          ]
+        },
+        {
+          "id": "standings_check",
+          "title": "Standings Check: One Week Left",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Standings check! One week left in the regular season, eight playoff spots, and Team Nelson is sitting at 12-1, six straight, first in points! THE NELSON NATION!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Say whatttt is second at 10-2, but seventh in points for. Team epps and Tomfootballteam are 9-3, and they're second and third in points. Somebody's record is outrunning their scoring, and it's not those two."
+            },
+            {
+              "speaker": "mike",
+              "text": "Team epps, SEVEN STRAIGHT! That's the hottest streak in the league!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Yall suck is 8-4, Moravia RD MMG is 7-5 on a two-game skid and tenth in points. phillip's Perfect Team and Team Ayers are 6-6, sitting in the last two playoff spots."
+            },
+            {
+              "speaker": "mike",
+              "text": "And right behind them, The Conqueror at 5-7, fifth in points for, and one zero-point margin away from feeling a lot better about life!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Lorde Commish is 5-8, fourth in points for. Fourth-most points, five wins. The commissioner has built the most powerful sub-.500 team in league history, at least this season."
+            },
+            {
+              "speaker": "mike",
+              "text": "Now the basement! The race NOBODY wants to win! The GOAT, Northeast Winners and Lul Daddy all at 3-9!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "And GetBackGang at 1-11, six straight losses, dead last in points for at 1,294.5. Two games behind the 3-9 pack with one regular-season week left."
+            },
+            {
+              "speaker": "mike",
+              "text": "GetBackGang, the punishment is warming up in the bullpen. I can hear it stretching."
+            }
+          ]
+        },
+        {
+          "id": "next_week",
+          "title": "Next Week: Heavyweight Bout",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Next week's main event! Say whatttt at 10-2 heads to Tomfootballteam at 9-3! Brock 'n' Roll versus the second-best record in the league!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Say whatttt leads the all-time series 3-2. But Tomfootballteam is third in points for and Say whatttt is seventh. One of these teams has been scoring, and one of them has been winning."
+            },
+            {
+              "speaker": "mike",
+              "text": "Undercard alert! The Conqueror visits Lorde Commish, series tied 4-4! The tie team versus the commissioner who just dropped 179.5!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "And Team epps, winners of seven straight, travels to 1-11 GetBackGang. GetBackGang leads that series 3-1. It's their best shot at ruining someone's week."
+            },
+            {
+              "speaker": "mike",
+              "text": "GetBackGang, if you're gonna get back, NOW would be the time!"
+            }
+          ]
+        },
+        {
+          "id": "sign_off",
+          "title": "Sign Off",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "That's the show! I'm Big Mike Malone, and remember: start your studs, check your kickers, and for the love of all that is holy, do NOT bench Christian McCaffrey!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "I'm Tasha Reid. Yall suck and The Conqueror, next time you both score 88.5, maybe skip the halftime show. See you next week on Bloodsport Center."
+            }
+          ]
+        }
+      ],
+      "awards": {
+        "playerOfTheWeek": {
+          "name": "Brock Purdy",
+          "position": "QB",
+          "points": 54,
+          "team": "Tomfootballteam"
+        },
+        "highScore": {
+          "team": "Lorde Commish",
+          "score": 179.5
+        },
+        "lowScore": {
+          "team": "The Conqueror",
+          "score": 88.5
+        },
+        "beatdown": {
+          "winner": "Lorde Commish",
+          "loser": "Northeast Winners",
+          "margin": 82.5
+        },
+        "nailBiter": {
+          "winner": "Yall suck",
+          "loser": "The Conqueror",
+          "margin": 0
+        },
+        "benchBlunder": {
+          "team": "Northeast Winners",
+          "benched": "Christian McCaffrey",
+          "benchedPoints": 29.5,
+          "started": "Cam Skattebo",
+          "startedPoints": 0,
+          "position": "RB",
+          "pointsLost": 29.5
+        },
+        "dudOfTheWeek": {
+          "team": "phillip's Perfect Team",
+          "name": "Commanders D/ST",
+          "position": "D/ST",
+          "points": -2
+        }
+      },
+      "scores": [
+        {
+          "away": {
+            "team": "Yall suck",
+            "score": 88.5
+          },
+          "home": {
+            "team": "The Conqueror",
+            "score": 88.5
+          },
+          "winner": "Yall suck"
+        },
+        {
+          "away": {
+            "team": "Lorde Commish",
+            "score": 179.5
+          },
+          "home": {
+            "team": "Northeast Winners",
+            "score": 97
+          },
+          "winner": "Lorde Commish"
+        },
+        {
+          "away": {
+            "team": "Tomfootballteam",
+            "score": 172.5
+          },
+          "home": {
+            "team": "phillip's Perfect Team",
+            "score": 129.5
+          },
+          "winner": "Tomfootballteam"
+        },
+        {
+          "away": {
+            "team": "Team epps",
+            "score": 126.5
+          },
+          "home": {
+            "team": "Lul Daddy",
+            "score": 114.5
+          },
+          "winner": "Team epps"
+        },
+        {
+          "away": {
+            "team": "Team Ayers",
+            "score": 153.5
+          },
+          "home": {
+            "team": "Heavy Gewts",
+            "score": 138.5
+          },
+          "winner": "Team Ayers"
+        },
+        {
+          "away": {
+            "team": "Say whatttt",
+            "score": 136
+          },
+          "home": {
+            "team": "GetBackGang",
+            "score": 90.5
+          },
+          "winner": "Say whatttt"
+        },
+        {
+          "away": {
+            "team": "Team Nelson",
+            "score": 146
+          },
+          "home": {
+            "team": "Moravia RD MMG",
+            "score": 122.5
+          },
+          "winner": "Team Nelson"
+        }
+      ]
     }
   }
 }
