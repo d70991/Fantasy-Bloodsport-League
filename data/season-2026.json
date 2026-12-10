@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "leagueName": "Fantasy Bloodsport League",
-  "updatedAt": "2026-12-08T22:16:29.995Z",
+  "updatedAt": "2026-12-10T01:22:10.446Z",
   "currentWeek": 14,
   "regularSeasonWeeks": 14,
   "playoffTeamCount": 8,
@@ -65,10 +65,10 @@
       "abbrev": "WB3",
       "divisionId": 3,
       "wins": 5,
-      "losses": 7,
-      "ties": 0,
-      "pointsFor": 1860.5,
-      "pointsAgainst": 1717,
+      "losses": 6,
+      "ties": 1,
+      "pointsFor": 1835.5,
+      "pointsAgainst": 1665.5,
       "streak": "L1",
       "playoffSeed": 9
     },
@@ -103,12 +103,12 @@
       "name": "Yall suck",
       "abbrev": "NERC",
       "divisionId": 3,
-      "wins": 8,
+      "wins": 7,
       "losses": 4,
-      "ties": 0,
-      "pointsFor": 1853.5,
-      "pointsAgainst": 1734.5,
-      "streak": "W1",
+      "ties": 1,
+      "pointsFor": 1802,
+      "pointsAgainst": 1709.5,
+      "streak": "L1",
       "playoffSeed": 5
     },
     {
@@ -1397,13 +1397,13 @@
       "week": 13,
       "home": {
         "teamId": 9,
-        "score": 202
+        "score": 177
       },
       "away": {
         "teamId": 12,
-        "score": 228.5
+        "score": 177
       },
-      "winner": 12,
+      "winner": "tie",
       "playoff": false,
       "tier": "NONE"
     },
