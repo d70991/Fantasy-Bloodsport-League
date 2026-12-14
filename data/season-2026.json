@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "leagueName": "Fantasy Bloodsport League",
-  "updatedAt": "2026-12-11T14:33:34.419Z",
+  "updatedAt": "2026-12-14T02:23:13.819Z",
   "currentWeek": 14,
   "regularSeasonWeeks": 14,
   "playoffTeamCount": 8,
@@ -1495,11 +1495,11 @@
       "week": 14,
       "home": {
         "teamId": 1,
-        "score": 0
+        "score": 109
       },
       "away": {
         "teamId": 9,
-        "score": 0
+        "score": 114
       },
       "winner": null,
       "playoff": false,
@@ -1509,11 +1509,11 @@
       "week": 14,
       "home": {
         "teamId": 4,
-        "score": 0
+        "score": 60
       },
       "away": {
         "teamId": 14,
-        "score": 0
+        "score": 159.5
       },
       "winner": null,
       "playoff": false,
@@ -1523,11 +1523,11 @@
       "week": 14,
       "home": {
         "teamId": 22,
-        "score": 16
+        "score": 166
       },
       "away": {
         "teamId": 15,
-        "score": 12.5
+        "score": 85.5
       },
       "winner": null,
       "playoff": false,
@@ -1537,11 +1537,11 @@
       "week": 14,
       "home": {
         "teamId": 6,
-        "score": 0
+        "score": 117
       },
       "away": {
         "teamId": 10,
-        "score": 31
+        "score": 103.5
       },
       "winner": null,
       "playoff": false,
@@ -1551,11 +1551,11 @@
       "week": 14,
       "home": {
         "teamId": 12,
-        "score": 0
+        "score": 85
       },
       "away": {
         "teamId": 16,
-        "score": 12
+        "score": 140
       },
       "winner": null,
       "playoff": false,
@@ -1565,11 +1565,11 @@
       "week": 14,
       "home": {
         "teamId": 21,
-        "score": 0
+        "score": 26.5
       },
       "away": {
         "teamId": 20,
-        "score": 0
+        "score": 159.5
       },
       "winner": null,
       "playoff": false,
@@ -1579,11 +1579,11 @@
       "week": 14,
       "home": {
         "teamId": 24,
-        "score": 7.5
+        "score": 85
       },
       "away": {
         "teamId": 23,
-        "score": 6
+        "score": 163.5
       },
       "winner": null,
       "playoff": false,
