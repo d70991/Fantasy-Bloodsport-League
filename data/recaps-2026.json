@@ -5399,6 +5399,421 @@
           "winner": "Team Nelson"
         }
       ]
+    },
+    "14": {
+      "week": 14,
+      "generatedAt": "2026-12-15T08:26:02.150Z",
+      "model": "claude-opus-5-5",
+      "episodeTitle": "Regular Season Over, Richardson Rides the Pine",
+      "teaser": "The regular season ends with The GOAT hitting 200, Heavy Gewts winning by 112.5 anyway, and GetBackGang locked at the bottom at 1-12.",
+      "segments": [
+        {
+          "id": "cold_open",
+          "title": "Week 14: The Final Bell",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "WELCOME to Bloodsport Center! Week 14, the last week of the regular season, and folks, THE GOAT just dropped TWO HUNDRED POINTS! Two-zero-zero!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "The highest score of the week. Also, The GOAT is 4-9."
+            },
+            {
+              "speaker": "mike",
+              "text": "Tasha, let a man have his moment."
+            },
+            {
+              "speaker": "tasha",
+              "text": "I'll give you another one. Heavy Gewts won by 112.5 points and still left a 47-point quarterback on the bench."
+            },
+            {
+              "speaker": "mike",
+              "text": "Forty-seven! That is exactly what Northeast Winners scored as an ENTIRE TEAM. We'll get there. Oh, we will get there."
+            }
+          ]
+        },
+        {
+          "id": "around_the_league",
+          "title": "Around the League",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Quick hits! Lorde Commish takes down The Conqueror 165 to 128. The Commish wins his own league's games. Very fair, very legal."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Heavy Gewts flattened Northeast Winners 159.5 to 47. That's the beatdown, and we'll do the autopsy later."
+            },
+            {
+              "speaker": "mike",
+              "text": "Battle of the 10-3s! Tomfootballteam smokes Say whatttt 175 to 109.5. Jaxon Smith-Njigba with 42.5 and that's five straight for Tomfootballteam!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Say whatttt benched Justin Herbert's 54 points to start C.J. Stroud's 34.5. That's the kind of call that loses a first-place showdown."
+            },
+            {
+              "speaker": "mike",
+              "text": "The GOAT hangs 200 on Moravia RD MMG, who managed 122.5. Moravia has now dropped three straight!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Moravia started Joe Milton III for 3 points while J.J. McCarthy put up 17 on the bench. That's 14 points down before kickoff."
+            },
+            {
+              "speaker": "mike",
+              "text": "Team Ayers rolls Yall suck 142 to 85! Jared Goff with 48.5, Ayers wins three in a row, and Yall suck... well, the team name said it."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Team epps over GetBackGang, 169 to 64.5. Sam Darnold had 51.5. That's eight straight wins for Team epps, the longest active winning streak in the league."
+            },
+            {
+              "speaker": "mike",
+              "text": "And phillip's Perfect Team beats Lul Daddy 174.5 to 96.5. phillip's leads that series 3-0. Lul Daddy has never beaten them!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Team Nelson had the week off and is still 12-1. They didn't need to show up."
+            }
+          ]
+        },
+        {
+          "id": "game_of_the_week",
+          "title": "Game of the Week: A 37-Point Thriller?",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Game of the Week! The closest finish in Week 14! Lorde Commish over The Conqueror by a heart-stopping... thirty-seven points."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Every game this week was decided by at least 37. This was the nail-biter, if you've got very long nails."
+            },
+            {
+              "speaker": "mike",
+              "text": "Jordan Love with FIFTY-FOUR for the Commish! Zach Charbonnet adds 24.5. Lorde Commish wins even with a goose egg from his kicker, Brandon Aubrey!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "The Conqueror had Chase Brown at 27.5, but Mike Evans gave them 1.5. They also started Fernando Mendoza for 17 over Jayden Daniels' 25.5, which cost them 8.5."
+            },
+            {
+              "speaker": "mike",
+              "text": "Not enough to cover 37, but enough to hurt! Lorde Commish takes a 5-4 lead in the all-time series and finishes on two straight wins."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Two straight wins to finish 6-8. The Commish peaked right after it stopped mattering."
+            }
+          ]
+        },
+        {
+          "id": "beatdown",
+          "title": "The Beatdown: 112.5 Points of Pain",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Ladies and gentlemen, the BEATDOWN. Heavy Gewts 159.5. Northeast Winners... 47. A margin of ONE HUNDRED TWELVE AND A HALF!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "That 47 was the lowest score in the league this week. Their top scorer was Christian McCaffrey with 19, then Caleb Douglas and Cam Skattebo at 10.5 each."
+            },
+            {
+              "speaker": "mike",
+              "text": "And the defense! The Bills D/ST put up NEGATIVE SEVEN! They didn't just fail to score, they took points off the board!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Meanwhile the Patriots D/ST scored 11 on their bench. That one swap was an 18-point mistake."
+            },
+            {
+              "speaker": "mike",
+              "text": "Jonathan Taylor dropped 36 for the Gewts, Patrick Mahomes 27, Travis Kelce 26.5. Heavy Gewts even had their kicker go negative two and still won by a hundred-plus!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Heavy Gewts now leads this series 6-2. Northeast Winners is 3-10 and has lost two straight. The name is now officially aspirational."
+            }
+          ]
+        },
+        {
+          "id": "player_of_the_week",
+          "title": "Player of the Week: Josh Allen",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Player of the Week, and it's not close! Josh Allen, The GOAT, SIXTY-THREE AND A HALF POINTS! Put him in a museum!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Allen outscored Moravia RD MMG's top three starters combined. James Cook III, Harold Fannin Jr. and Luther Burden III added up to 66... okay, almost."
+            },
+            {
+              "speaker": "mike",
+              "text": "ALMOST! One quarterback nearly matching three starters! And The GOAT hits 200, the high score of the week!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "And our Dud of the Week, for a second straight segment: the Bills D/ST, negative 7 for Northeast Winners."
+            },
+            {
+              "speaker": "mike",
+              "text": "Negative seven! You'd have done better starting an empty slot!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "By seven points, yes."
+            }
+          ]
+        },
+        {
+          "id": "bench_blunder",
+          "title": "Bench Blunder: Richardson Rides Pine",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Now, Heavy Gewts won by 112.5. Big win. HOWEVER."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Heavy Gewts benched Anthony Richardson Sr. and his 47 points to start Patrick Mahomes, who scored 27. That's 20 points left on the bench, the biggest blunder of the week."
+            },
+            {
+              "speaker": "mike",
+              "text": "Richardson's 47 on the BENCH equals Northeast Winners' whole team! Heavy Gewts could have won with their bench quarterback alone! Okay, tied. But still!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Heavy Gewts had 100.5 points on the bench. Northeast Winners had 47 points total. That one matchup sums up the season."
+            },
+            {
+              "speaker": "mike",
+              "text": "Honorable mention to the quarterback room at Tomfootballteam, who sat Bryce Young's 56 points and still won by 65.5!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Bryce Young's 56 was the most points of any benched player in our data. Tomfootballteam won anyway."
+            }
+          ]
+        },
+        {
+          "id": "standings_check",
+          "title": "Standings Check: Final Regular Season",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "The regular season is IN THE BOOKS! Team Nelson sits on top at 12-1 with six straight wins and the most points in the league!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Then a three-way logjam at 10-3: Team epps on eight straight, Tomfootballteam on five straight, and Say whatttt, who is ninth in points scored."
+            },
+            {
+              "speaker": "mike",
+              "text": "Say whatttt, the luckiest 10-3 in America! Then Yall suck at 7-5-1, and three teams at 7-6: phillip's Perfect Team, Moravia RD MMG and Team Ayers round out the top eight."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Team Ayers is 12th in points and finishes in the top eight. Moravia is sliding in on a three-game skid."
+            },
+            {
+              "speaker": "mike",
+              "text": "Heartbreak for The Conqueror! Third in the league in points and stuck at 5-7-1!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Lorde Commish was fifth in points and finished 6-8. Scoring points wasn't the problem for either of them."
+            },
+            {
+              "speaker": "mike",
+              "text": "And down in the basement where the punishment lives: Northeast Winners and Lul Daddy at 3-10..."
+            },
+            {
+              "speaker": "tasha",
+              "text": "...and GetBackGang at 1-12, last in points, on a seven-game losing streak, the longest in the league. They finish the regular season at the bottom, two games back of anyone else."
+            },
+            {
+              "speaker": "mike",
+              "text": "GetBackGang, I hope you've been stretching. Whatever Lorde Commish has planned, you're looking a lot closer to it than everyone else."
+            }
+          ]
+        },
+        {
+          "id": "next_week",
+          "title": "Next Week: Streak vs. Streak",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Next week's marquee: Team Ayers, winners of three straight, heads to Tomfootballteam, winners of FIVE straight!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Tomfootballteam is 10-3 and fourth in points. Team Ayers is 7-6 and 12th in points. On paper, it's a mismatch."
+            },
+            {
+              "speaker": "mike",
+              "text": "BUT! Team Ayers leads the all-time series 1-0! They've never lost to Tomfootballteam! Upset alert! Sirens!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "A one-game series. Calling that a rivalry is generous."
+            },
+            {
+              "speaker": "mike",
+              "text": "Also watch Team Nelson vs Moravia RD MMG, where Nelson leads 6-1, and phillip's Perfect Team at Team epps, tied 1-1."
+            },
+            {
+              "speaker": "tasha",
+              "text": "And down below, Lul Daddy versus Northeast Winners, both 3-10, series tied 1-1. Plus a rematch: The Conqueror gets another shot at Lorde Commish, down 5-4 all time."
+            },
+            {
+              "speaker": "mike",
+              "text": "Revenge! Maybe this time they start the right quarterback!"
+            }
+          ]
+        },
+        {
+          "id": "sign_off",
+          "title": "Sign Off",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "That's the regular season, Bloodsport! I'm Big Mike Malone, and Heavy Gewts, check your bench before you set your lineup!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "I'm Tasha Reid. Northeast Winners, your bench defense scored 11 and your starting one scored negative 7. Maybe flip a coin next time."
+            },
+            {
+              "speaker": "mike",
+              "text": "GetBackGang, we'll be thinking of you. Goodnight!"
+            }
+          ]
+        }
+      ],
+      "awards": {
+        "playerOfTheWeek": {
+          "name": "Josh Allen",
+          "position": "QB",
+          "points": 63.5,
+          "team": "The GOAT"
+        },
+        "highScore": {
+          "team": "The GOAT",
+          "score": 200
+        },
+        "lowScore": {
+          "team": "Northeast Winners",
+          "score": 47
+        },
+        "beatdown": {
+          "winner": "Heavy Gewts",
+          "loser": "Northeast Winners",
+          "margin": 112.5
+        },
+        "nailBiter": {
+          "winner": "Lorde Commish",
+          "loser": "The Conqueror",
+          "margin": 37
+        },
+        "benchBlunder": {
+          "team": "Heavy Gewts",
+          "benched": "Anthony Richardson Sr.",
+          "benchedPoints": 47,
+          "started": "Patrick Mahomes",
+          "startedPoints": 27,
+          "position": "QB",
+          "pointsLost": 20
+        },
+        "dudOfTheWeek": {
+          "team": "Northeast Winners",
+          "name": "Bills D/ST",
+          "position": "D/ST",
+          "points": -7
+        }
+      },
+      "scores": [
+        {
+          "away": {
+            "team": "The Conqueror",
+            "score": 128
+          },
+          "home": {
+            "team": "Lorde Commish",
+            "score": 165
+          },
+          "winner": "Lorde Commish"
+        },
+        {
+          "away": {
+            "team": "Heavy Gewts",
+            "score": 159.5
+          },
+          "home": {
+            "team": "Northeast Winners",
+            "score": 47
+          },
+          "winner": "Heavy Gewts"
+        },
+        {
+          "away": {
+            "team": "Say whatttt",
+            "score": 109.5
+          },
+          "home": {
+            "team": "Tomfootballteam",
+            "score": 175
+          },
+          "winner": "Tomfootballteam"
+        },
+        {
+          "away": {
+            "team": "Moravia RD MMG",
+            "score": 122.5
+          },
+          "home": {
+            "team": "The GOAT",
+            "score": 200
+          },
+          "winner": "The GOAT"
+        },
+        {
+          "away": {
+            "team": "Team Ayers",
+            "score": 142
+          },
+          "home": {
+            "team": "Yall suck",
+            "score": 85
+          },
+          "winner": "Team Ayers"
+        },
+        {
+          "away": {
+            "team": "Team epps",
+            "score": 169
+          },
+          "home": {
+            "team": "GetBackGang",
+            "score": 64.5
+          },
+          "winner": "Team epps"
+        },
+        {
+          "away": {
+            "team": "phillip's Perfect Team",
+            "score": 174.5
+          },
+          "home": {
+            "team": "Lul Daddy",
+            "score": 96.5
+          },
+          "winner": "phillip's Perfect Team"
+        }
+      ]
     }
   }
 }
