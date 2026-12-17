@@ -20,13 +20,17 @@ cd "$SCRIPT_DIR"
 
 echo "Syncing site files to s3://$BUCKET_NAME ..."
 
+# Allowlist: only public site files go to S3. Everything else (scripts/, .github/,
+# workflow secrets, dev notes) stays out of the bucket.
 aws s3 sync . "s3://$BUCKET_NAME" \
   --delete \
-  --exclude ".*" \
-  --exclude "deploy-aws.sh" \
-  --exclude "README*" \
-  --exclude "node_modules/*" \
-  --exclude "*.log"
+  --exclude "*" \
+  --include "*.html" \
+  --include "css/*" \
+  --include "js/*" \
+  --include "data/*" \
+  --include "images/*" \
+  --exclude "*.DS_Store"
 
 echo "Upload complete."
 
