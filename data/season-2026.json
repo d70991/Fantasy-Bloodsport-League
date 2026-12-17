@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "leagueName": "Fantasy Bloodsport League",
-  "updatedAt": "2026-12-15T08:24:56.669Z",
+  "updatedAt": "2026-12-17T17:08:34.949Z",
   "currentWeek": 15,
   "regularSeasonWeeks": 14,
   "playoffTeamCount": 8,
@@ -28,7 +28,7 @@
       "wins": 6,
       "losses": 8,
       "ties": 0,
-      "pointsFor": 1913.5,
+      "pointsFor": 1914,
       "pointsAgainst": 1974.5,
       "streak": "W2",
       "playoffSeed": 9
@@ -68,7 +68,7 @@
       "losses": 7,
       "ties": 1,
       "pointsFor": 1963.5,
-      "pointsAgainst": 1830.5,
+      "pointsAgainst": 1831,
       "streak": "L1",
       "playoffSeed": 10
     },
@@ -1495,7 +1495,7 @@
       "week": 14,
       "home": {
         "teamId": 1,
-        "score": 165
+        "score": 165.5
       },
       "away": {
         "teamId": 9,
