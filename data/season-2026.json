@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "leagueName": "Fantasy Bloodsport League",
-  "updatedAt": "2026-12-17T17:08:34.949Z",
+  "updatedAt": "2026-12-18T04:50:25.218Z",
   "currentWeek": 15,
   "regularSeasonWeeks": 14,
   "playoffTeamCount": 8,
@@ -1597,7 +1597,7 @@
       },
       "away": {
         "teamId": 10,
-        "score": 0
+        "score": -2
       },
       "winner": null,
       "playoff": true,
@@ -1607,7 +1607,7 @@
       "week": 15,
       "home": {
         "teamId": 15,
-        "score": 0
+        "score": 21
       },
       "away": {
         "teamId": 12,
@@ -1625,7 +1625,7 @@
       },
       "away": {
         "teamId": 23,
-        "score": 0
+        "score": 6
       },
       "winner": null,
       "playoff": true,
@@ -1635,11 +1635,11 @@
       "week": 15,
       "home": {
         "teamId": 22,
-        "score": 0
+        "score": 62
       },
       "away": {
         "teamId": 16,
-        "score": 0
+        "score": 13
       },
       "winner": null,
       "playoff": true,
@@ -1649,11 +1649,11 @@
       "week": 15,
       "home": {
         "teamId": 1,
-        "score": 0
+        "score": 9
       },
       "away": {
         "teamId": 9,
-        "score": 0
+        "score": 13.5
       },
       "winner": null,
       "playoff": true,
@@ -1677,7 +1677,7 @@
       "week": 15,
       "home": {
         "teamId": 4,
-        "score": 0
+        "score": 35.5
       },
       "away": {
         "teamId": 24,
