@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "leagueName": "Fantasy Bloodsport League",
-  "updatedAt": "2026-12-20T23:59:18.902Z",
+  "updatedAt": "2026-12-21T04:56:53.275Z",
   "currentWeek": 15,
   "regularSeasonWeeks": 14,
   "playoffTeamCount": 8,
@@ -1593,11 +1593,11 @@
       "week": 15,
       "home": {
         "teamId": 11,
-        "score": 148.5
+        "score": 188
       },
       "away": {
         "teamId": 10,
-        "score": 96.5
+        "score": 102
       },
       "winner": null,
       "playoff": true,
@@ -1607,11 +1607,11 @@
       "week": 15,
       "home": {
         "teamId": 15,
-        "score": 150.5
+        "score": 161.5
       },
       "away": {
         "teamId": 12,
-        "score": 107.5
+        "score": 152
       },
       "winner": null,
       "playoff": true,
@@ -1621,11 +1621,11 @@
       "week": 15,
       "home": {
         "teamId": 20,
-        "score": 127
+        "score": 129
       },
       "away": {
         "teamId": 23,
-        "score": 135.5
+        "score": 136
       },
       "winner": null,
       "playoff": true,
@@ -1635,11 +1635,11 @@
       "week": 15,
       "home": {
         "teamId": 22,
-        "score": 126
+        "score": 134.5
       },
       "away": {
         "teamId": 16,
-        "score": 98.5
+        "score": 138
       },
       "winner": null,
       "playoff": true,
@@ -1649,7 +1649,7 @@
       "week": 15,
       "home": {
         "teamId": 1,
-        "score": 123.5
+        "score": 144
       },
       "away": {
         "teamId": 9,
@@ -1663,11 +1663,11 @@
       "week": 15,
       "home": {
         "teamId": 14,
-        "score": 96
+        "score": 100.5
       },
       "away": {
         "teamId": 6,
-        "score": 153
+        "score": 163
       },
       "winner": null,
       "playoff": true,
@@ -1677,11 +1677,11 @@
       "week": 15,
       "home": {
         "teamId": 4,
-        "score": 112
+        "score": 114
       },
       "away": {
         "teamId": 24,
-        "score": 122.5
+        "score": 129.5
       },
       "winner": null,
       "playoff": true,
