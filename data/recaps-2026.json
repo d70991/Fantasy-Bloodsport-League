@@ -5814,6 +5814,348 @@
           "winner": "phillip's Perfect Team"
         }
       ]
+    },
+    "15": {
+      "week": 15,
+      "generatedAt": "2026-12-22T17:54:21.437Z",
+      "model": "claude-opus-5-5",
+      "episodeTitle": "Half a Point, a 60-Point Mauling, and a Bench Fire",
+      "teaser": "Say whatttt survives by half a point while benching 43.5, Team Nelson drops 188, and Bryce Young watches Tomfootballteam's season end from the bench.",
+      "segments": [
+        {
+          "id": "cold_open",
+          "title": "Playoffs Open in Chaos",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "WELCOME TO BLOODSPORT CENTER, playoff edition! Week 15, the bracket is LIVE, and Say whatttt just escaped by ONE HALF OF ONE POINT!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "161.5 to 161. And they did it while Justin Herbert scored 43.5 on their bench."
+            },
+            {
+              "speaker": "mike",
+              "text": "They survived their own lineup, Tasha! That's not luck, that's a cry for help!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Meanwhile Team Nelson put up 188, the high score of the week. So the night had a theme: one team barely survived, one team didn't break a sweat."
+            }
+          ]
+        },
+        {
+          "id": "around_the_league",
+          "title": "Around the League",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Quick hits, let's GO. Team Nelson flattens Moravia RD MMG, 188 to 127.5. Moravia is out of the hunt."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Say whatttt over Yall suck, 161.5 to 161. Half a point. Yall suck now has to live with that."
+            },
+            {
+              "speaker": "mike",
+              "text": "phillip's Perfect Team knocks off Team epps, 140 to 129! The 7-6 squad takes out the 10-3 squad!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "And Team Ayers edges Tomfootballteam, 138 to 134.5. Another 7-6 team sending a 10-3 team home. The regular season standings are officially a suggestion."
+            },
+            {
+              "speaker": "mike",
+              "text": "Two upsets in one round! I LOVE the playoffs!"
+            }
+          ]
+        },
+        {
+          "id": "game_of_the_week",
+          "title": "Game of the Week: Half a Point",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Game of the Week: Say whatttt 161.5, Yall suck 161. Jahmyr Gibbs went OFF for Yall suck, 44.5 points! Joe Burrow added 34.5!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "And they still lost, because Pat Freiermuth started at tight end and scored 9 while Tommy Tremble scored 18 on the bench. That's 9 points left behind in a game lost by 0.5."
+            },
+            {
+              "speaker": "mike",
+              "text": "NINE POINTS! You needed ONE! One field goal attempt, one garbage-time catch, ANYTHING!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Emmett Johnson chipped in 3.5 as a starter too. So the margin was hiding in a couple of places."
+            },
+            {
+              "speaker": "mike",
+              "text": "Credit to Say whatttt: Sean Tucker with 31.5, C.J. Stroud 25, Ja'Marr Chase 24. They got just enough."
+            },
+            {
+              "speaker": "tasha",
+              "text": "\"Just enough\" is generous. Hold that thought for the Bench Blunder."
+            }
+          ]
+        },
+        {
+          "id": "beatdown",
+          "title": "The Beatdown: Nelson 188",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Now THIS is what I live for. Team Nelson 188, Moravia RD MMG 127.5. A 60.5-point MASSACRE. I'm calling him the Nelson Nuke!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Kirk Cousins 36, Tetairoa McMillan 35.5, Chuba Hubbard 35. Three starters at 35-plus. Drake London scored 0 and it didn't matter at all."
+            },
+            {
+              "speaker": "mike",
+              "text": "Moravia, my friends. Your kicker. Eddy Pineiro. NEGATIVE TWO points. You started a kicker who took points OFF the board in an elimination game!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "And Joe Milton III scored 37 on the bench while J.J. McCarthy started and scored 21.5. Moravia left 99 points on the bench overall."
+            },
+            {
+              "speaker": "mike",
+              "text": "Ninety-nine on the bench! That's a whole second team sitting in the stands!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "To be fair to Moravia, even the right quarterback only closes 15.5 of a 60.5-point gap. This one was over no matter what."
+            },
+            {
+              "speaker": "mike",
+              "text": "That's not fair to Moravia, Tasha, that's WORSE for Moravia!"
+            }
+          ]
+        },
+        {
+          "id": "player_of_the_week",
+          "title": "Player of the Week",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Player of the Week: Caleb Williams, 49.5 points for phillip's Perfect Team! He carried them right past a 10-3 team!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Top single score of the week. Josh Jacobs 27.5 and Ashton Jeanty 25.5 helped. Ladd McConkey contributed 3.5 while Malik Nabers had 18 on the bench."
+            },
+            {
+              "speaker": "mike",
+              "text": "Phillip's Perfect Team, everybody. Perfect is doing some heavy lifting in that name."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Now the Dud of the Week: the Bengals D/ST, negative 9 for Tomfootballteam."
+            },
+            {
+              "speaker": "mike",
+              "text": "NEGATIVE NINE! In a game they lost by 3.5! Bench the defense and you're still playing next week in the winners' bracket!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Brock Purdy scored 48 for them. The defense handed back almost a fifth of it."
+            }
+          ]
+        },
+        {
+          "id": "bench_blunder",
+          "title": "Bench Blunder: Herbert Sits",
+          "lines": [
+            {
+              "speaker": "tasha",
+              "text": "Bench Blunder goes to the winners. Say whatttt started C.J. Stroud for 25 and benched Justin Herbert, who scored 43.5. That's 18.5 points lost."
+            },
+            {
+              "speaker": "mike",
+              "text": "The biggest blunder of the week belongs to a team that ADVANCED. In a game decided by half a point! That's living on the edge, baby!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Honorable mention: Tomfootballteam benched Bryce Young, who scored 59, the most of anyone on this week's bench blunder list. Purdy's 48 was great. Young's 59 was 11 points better."
+            },
+            {
+              "speaker": "mike",
+              "text": "Eleven points! They lost by 3.5! Tomfootballteam, Bryce Young was RIGHT THERE!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "119 bench points too. Their bench outscored nobody, technically, because benches don't count. That's the whole problem."
+            }
+          ]
+        },
+        {
+          "id": "standings_check",
+          "title": "Who's Still Alive",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Standings check, playoff style! Still alive: Team Nelson, Say whatttt, phillip's Perfect Team, and Team Ayers!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "That's the 12-1 team, a 10-3 team, and two 7-6 teams. Team epps and Tomfootballteam both went 10-3 and both get to watch."
+            },
+            {
+              "speaker": "mike",
+              "text": "Two 7-6 squads crashing the party! Cinderella's wearing a fantasy jersey this year!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Now the race nobody wants to win. GetBackGang sits at 1-12, the worst record on the board. Lul Daddy is 3-10, The GOAT is 4-9."
+            },
+            {
+              "speaker": "mike",
+              "text": "GetBackGang, the punishment is staring at you, and it's not blinking!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "And next week GetBackGang draws Heavy Gewts, who lead that series 3-0. History is not a friend."
+            }
+          ]
+        },
+        {
+          "id": "next_week",
+          "title": "Next Week: Nelson vs. Say whatttt",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Next week's main event: Say whatttt at Team Nelson! The Nelson Nuke, fresh off 188, against the half-point escape artists!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "All-time series is tied 3-3. Somebody leaves with the edge and a trip forward."
+            },
+            {
+              "speaker": "mike",
+              "text": "Say whatttt, you can't bench 43.5 against THIS team. You'll lose by sixty!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Other side of the bracket: Team Ayers at phillip's Perfect Team. First meeting ever, both 7-6. One Cinderella keeps going."
+            },
+            {
+              "speaker": "mike",
+              "text": "And down in the consolation games, Team epps and Tomfootballteam, series tied 1-1, battling for pride!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Plus Moravia RD MMG at Yall suck, where Yall suck leads 4-1. Losers' bracket, but at least someone wins something."
+            }
+          ]
+        },
+        {
+          "id": "sign_off",
+          "title": "Sign Off",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "That's the show! I'm Big Mike Malone, and Tomfootballteam, Bryce Young says hi from the bench!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "I'm Tasha Reid. Say whatttt, check your quarterback before kickoff next week. Half a point won't save you twice."
+            },
+            {
+              "speaker": "mike",
+              "text": "This has been BLOODSPORT CENTER!"
+            }
+          ]
+        }
+      ],
+      "awards": {
+        "playerOfTheWeek": {
+          "name": "Caleb Williams",
+          "position": "QB",
+          "points": 49.5,
+          "team": "phillip's Perfect Team"
+        },
+        "highScore": {
+          "team": "Team Nelson",
+          "score": 188
+        },
+        "lowScore": {
+          "team": "Moravia RD MMG",
+          "score": 127.5
+        },
+        "beatdown": {
+          "winner": "Team Nelson",
+          "loser": "Moravia RD MMG",
+          "margin": 60.5
+        },
+        "nailBiter": {
+          "winner": "Say whatttt",
+          "loser": "Yall suck",
+          "margin": 0.5
+        },
+        "benchBlunder": {
+          "team": "Say whatttt",
+          "benched": "Justin Herbert",
+          "benchedPoints": 43.5,
+          "started": "C.J. Stroud",
+          "startedPoints": 25,
+          "position": "QB",
+          "pointsLost": 18.5
+        },
+        "dudOfTheWeek": {
+          "team": "Tomfootballteam",
+          "name": "Bengals D/ST",
+          "position": "D/ST",
+          "points": -9
+        }
+      },
+      "scores": [
+        {
+          "away": {
+            "team": "Moravia RD MMG",
+            "score": 127.5
+          },
+          "home": {
+            "team": "Team Nelson",
+            "score": 188
+          },
+          "winner": "Team Nelson"
+        },
+        {
+          "away": {
+            "team": "Yall suck",
+            "score": 161
+          },
+          "home": {
+            "team": "Say whatttt",
+            "score": 161.5
+          },
+          "winner": "Say whatttt"
+        },
+        {
+          "away": {
+            "team": "phillip's Perfect Team",
+            "score": 140
+          },
+          "home": {
+            "team": "Team epps",
+            "score": 129
+          },
+          "winner": "phillip's Perfect Team"
+        },
+        {
+          "away": {
+            "team": "Team Ayers",
+            "score": 138
+          },
+          "home": {
+            "team": "Tomfootballteam",
+            "score": 134.5
+          },
+          "winner": "Team Ayers"
+        }
+      ]
     }
   }
 }
