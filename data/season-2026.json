@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "leagueName": "Fantasy Bloodsport League",
-  "updatedAt": "2026-12-25T05:28:24.151Z",
+  "updatedAt": "2026-12-26T16:47:50.219Z",
   "currentWeek": 16,
   "regularSeasonWeeks": 14,
   "playoffTeamCount": 8,
@@ -1695,7 +1695,7 @@
       },
       "away": {
         "teamId": 15,
-        "score": 2.5
+        "score": 16
       },
       "winner": null,
       "playoff": true,
@@ -1705,11 +1705,11 @@
       "week": 16,
       "home": {
         "teamId": 23,
-        "score": 0
+        "score": 43.5
       },
       "away": {
         "teamId": 16,
-        "score": 0
+        "score": 25
       },
       "winner": null,
       "playoff": true,
@@ -1719,11 +1719,11 @@
       "week": 16,
       "home": {
         "teamId": 22,
-        "score": 17
+        "score": 49
       },
       "away": {
         "teamId": 20,
-        "score": 15
+        "score": 36
       },
       "winner": null,
       "playoff": true,
@@ -1733,11 +1733,11 @@
       "week": 16,
       "home": {
         "teamId": 12,
-        "score": 11
+        "score": 21
       },
       "away": {
         "teamId": 10,
-        "score": 0
+        "score": 36.5
       },
       "winner": null,
       "playoff": true,
@@ -1747,11 +1747,11 @@
       "week": 16,
       "home": {
         "teamId": 1,
-        "score": 0
+        "score": 47
       },
       "away": {
         "teamId": 6,
-        "score": 2.5
+        "score": 94.5
       },
       "winner": null,
       "playoff": true,
@@ -1761,11 +1761,11 @@
       "week": 16,
       "home": {
         "teamId": 9,
-        "score": -4
+        "score": 25.5
       },
       "away": {
         "teamId": 24,
-        "score": 0
+        "score": 38.5
       },
       "winner": null,
       "playoff": true,
@@ -1775,11 +1775,11 @@
       "week": 16,
       "home": {
         "teamId": 14,
-        "score": 0
+        "score": 30.5
       },
       "away": {
         "teamId": 21,
-        "score": 0
+        "score": 12
       },
       "winner": null,
       "playoff": true,
