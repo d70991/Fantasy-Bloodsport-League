@@ -6156,6 +6156,338 @@
           "winner": "Team Ayers"
         }
       ]
+    },
+    "16": {
+      "week": 16,
+      "generatedAt": "2026-12-29T18:40:12.887Z",
+      "model": "claude-opus-5-5",
+      "episodeTitle": "Nelson Rolls On, Phillip's Bench Outscores the World",
+      "teaser": "Team Nelson drops 177 to stay hot, phillip's Perfect Team wins despite parking 40 points on the bench, and a 3-10 vs 3-10 showdown looms.",
+      "segments": [
+        {
+          "id": "cold_open",
+          "title": "Playoff Week 16: Nelson Won't Stop",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "WELCOME TO BLOODSPORT CENTER! Playoff football, baby, and Team Nelson just hung 177 on the board! That's the highest score of the week!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "It was also one of two scores this week. But yes, 177 beats 154, which is what Say whatttt put up."
+            },
+            {
+              "speaker": "mike",
+              "text": "154 points and you LOSE? In the playoffs? That's like bringing a flamethrower to a fight and the other guy brings a volcano!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Team Nelson is now 12-1 with a six-game win streak. The volcano has a record."
+            },
+            {
+              "speaker": "mike",
+              "text": "And over in the other bracket game, phillip's Perfect Team won while leaving 111 points on the bench. ONE HUNDRED ELEVEN."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Perfect is a strong word for that roster management. We'll get there."
+            }
+          ]
+        },
+        {
+          "id": "around_the_league",
+          "title": "Around the League",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Quick hits! Team Nelson takes down Say whatttt, 177 to 154!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Margin of 23. Team Nelson now leads that all-time series 4-3."
+            },
+            {
+              "speaker": "mike",
+              "text": "And phillip's Perfect Team handles Team Ayers, 145 to 125.5!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "First-ever meeting between those two, so phillip's Perfect Team leads the series 1-0. Team Ayers' 125.5 was the low score of the week."
+            }
+          ]
+        },
+        {
+          "id": "game_of_the_week",
+          "title": "Nail-Biter: Phillip's Over Ayers",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Our game of the week! The closest game on the slate! A 19.5-point thriller!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Calling a 19.5-point game a thriller is generous. It was the closest of two."
+            },
+            {
+              "speaker": "mike",
+              "text": "Hey, you take the nail-biter you're given! phillip's Perfect Team rode the backfield: Ashton Jeanty with 33.5 and Jacory Croskey-Merritt with 32.5!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "That's 66 points from two running backs. Team Ayers' top two backs, Emanuel Wilson at 25 and Omarion Hampton at 20.5, combined for 45.5."
+            },
+            {
+              "speaker": "mike",
+              "text": "And here's the twist of the knife: Team Ayers had Jared Goff on the bench for 29.5 while starting Cam Ward, who gave them 16.5!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "That's 13 points lost. They lost by 19.5. So even the right call doesn't save you, but it sure makes it closer."
+            },
+            {
+              "speaker": "mike",
+              "text": "And Stefon Diggs? Half a point. HALF. I've seen more production from a coin toss!"
+            }
+          ]
+        },
+        {
+          "id": "beatdown",
+          "title": "Beatdown: Nelson Buries Say whatttt",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "The BEATDOWN of the week! Team Nelson over Say whatttt by 23! Somebody check on Say whatttt!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "The beatdown was 23 points. In a normal week that's a Tuesday. But this lineup earned the roast."
+            },
+            {
+              "speaker": "mike",
+              "text": "Let's go through it! Jaylen Waddle in the lineup for 6.5 while Jakobi Meyers sat on the bench with 14! Why, Say whatttt? WHY?"
+            },
+            {
+              "speaker": "tasha",
+              "text": "That's 7.5 points lost. And Will Anderson Jr. started and delivered 2.5. Say whatttt left 72.5 points on the bench overall."
+            },
+            {
+              "speaker": "mike",
+              "text": "Meanwhile Team Nelson's running backs are running WILD. Chuba Hubbard, 32.5! Braelon Allen, 30! Kirk Cousins chipping in 27.5!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Here's the part that should hurt the most: Team Nelson won by 23 while starting Travis Hunter for zero and Derrick Henry for 9.5 over Justice Hill's 25.5 on the bench."
+            },
+            {
+              "speaker": "mike",
+              "text": "They spotted you 16 points on a bad RB call AND a goose egg at receiver, and you STILL couldn't get it done! That's a beatdown with a handicap!"
+            }
+          ]
+        },
+        {
+          "id": "player_of_the_week",
+          "title": "Player of the Week: Sean Tucker",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Player of the week! Sean Tucker, running back, Say whatttt, THIRTY-SIX POINTS! Call him the Tucker Truck!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Best performance of the week, in a loss. Tucker and Justin Herbert's 33 combined for 69 and it still wasn't enough."
+            },
+            {
+              "speaker": "mike",
+              "text": "Brutal. Absolutely brutal. Tucker did his job, the rest of the lineup filed for vacation."
+            },
+            {
+              "speaker": "tasha",
+              "text": "And our dud of the week: Travis Hunter, wide receiver, Team Nelson. Zero points."
+            },
+            {
+              "speaker": "mike",
+              "text": "ZERO! A bagel! And his team scored 177 anyway! Nelson basically played this one a man down and still won going away!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "That's either dominance or luck. With a 12-1 record, I'm leaning dominance."
+            }
+          ]
+        },
+        {
+          "id": "bench_blunder",
+          "title": "Bench Blunder: Perine Parked",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Bench blunder time, and oh, it's a GOOD one. phillip's Perfect Team. Samaje Perine. FORTY POINTS. On the BENCH."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Instead, Josh Jacobs got the start and put up 11.5. That's 28.5 points lost, the biggest blunder of the week."
+            },
+            {
+              "speaker": "mike",
+              "text": "Perfect Team? PERFECT? Phillip, you had a 40-point running back sitting in the dugout eating sunflower seeds!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Total bench points for phillip's Perfect Team: 111. Their bench outscored Team Ayers' starters by... no, it didn't. Ayers had 125.5. But it was closer than you'd like."
+            },
+            {
+              "speaker": "mike",
+              "text": "They won anyway, so Phillip gets away with it. This week. The playoff gods are taking notes."
+            }
+          ]
+        },
+        {
+          "id": "standings_check",
+          "title": "Playoff Picture: Who Survived",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Standings check! In the playoffs, it's simple: win and keep the dream alive. Team Nelson and phillip's Perfect Team got it done this round!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Team Nelson sits at 12-1 on a six-game heater. phillip's Perfect Team is 7-6 with a one-game win streak, and next week those two winners meet."
+            },
+            {
+              "speaker": "mike",
+              "text": "Say whatttt, 10-3, and Team Ayers, 7-6, took the L this week. They'll face each other next week."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Now, the race nobody wants to win. Lul Daddy and Northeast Winners are both 3-10, and with a last-place punishment hanging over this league, they play each other next week."
+            },
+            {
+              "speaker": "mike",
+              "text": "Northeast WINNERS at 3-10! The name is a lie! The name is a cry for help!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Lul Daddy is in no position to laugh. Same record."
+            }
+          ]
+        },
+        {
+          "id": "next_week",
+          "title": "Next Week: Phillip vs. The Machine",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "Next week's marquee matchup! phillip's Perfect Team, 7-6, heads to Team Nelson, 12-1! David versus Goliath, if David kept 40-point players on the bench!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Team Nelson leads the all-time series 2-1. So phillip's Perfect Team has beaten them before. Once."
+            },
+            {
+              "speaker": "mike",
+              "text": "Once is all you need! But Phillip, set your lineup this time. Start the guys who score points. Revolutionary concept."
+            },
+            {
+              "speaker": "tasha",
+              "text": "Team Nelson has issues too: zero from Travis Hunter and 16 points lost at running back this week. Neither of these teams is as perfect as one of them claims."
+            },
+            {
+              "speaker": "mike",
+              "text": "And don't sleep on the basement brawl! Lul Daddy at Northeast Winners, both 3-10, series tied 1-1!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "Tiebreaker for the series and possibly a lot of dignity. Lorde Commish is surely watching."
+            }
+          ]
+        },
+        {
+          "id": "sign_off",
+          "title": "Sign Off",
+          "lines": [
+            {
+              "speaker": "mike",
+              "text": "That's the show! I'm Big Mike Malone, and Phillip, if Perine scores 40 on your bench again, I'm driving over to set your lineup myself!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "I'm Tasha Reid. Say whatttt, you scored 154 and got called a beatdown victim. Take that with you all week."
+            },
+            {
+              "speaker": "mike",
+              "text": "Northeast Winners, Lul Daddy, one of you is getting closer to that punishment!"
+            },
+            {
+              "speaker": "tasha",
+              "text": "And the other one is still 3-10 or 4-10. Goodnight from Bloodsport Center."
+            }
+          ]
+        }
+      ],
+      "awards": {
+        "playerOfTheWeek": {
+          "name": "Sean Tucker",
+          "position": "RB",
+          "points": 36,
+          "team": "Say whatttt"
+        },
+        "highScore": {
+          "team": "Team Nelson",
+          "score": 177
+        },
+        "lowScore": {
+          "team": "Team Ayers",
+          "score": 125.5
+        },
+        "beatdown": {
+          "winner": "Team Nelson",
+          "loser": "Say whatttt",
+          "margin": 23
+        },
+        "nailBiter": {
+          "winner": "phillip's Perfect Team",
+          "loser": "Team Ayers",
+          "margin": 19.5
+        },
+        "benchBlunder": {
+          "team": "phillip's Perfect Team",
+          "benched": "Samaje Perine",
+          "benchedPoints": 40,
+          "started": "Josh Jacobs",
+          "startedPoints": 11.5,
+          "position": "RB",
+          "pointsLost": 28.5
+        },
+        "dudOfTheWeek": {
+          "team": "Team Nelson",
+          "name": "Travis Hunter",
+          "position": "WR",
+          "points": 0
+        }
+      },
+      "scores": [
+        {
+          "away": {
+            "team": "Say whatttt",
+            "score": 154
+          },
+          "home": {
+            "team": "Team Nelson",
+            "score": 177
+          },
+          "winner": "Team Nelson"
+        },
+        {
+          "away": {
+            "team": "Team Ayers",
+            "score": 125.5
+          },
+          "home": {
+            "team": "phillip's Perfect Team",
+            "score": 145
+          },
+          "winner": "phillip's Perfect Team"
+        }
+      ]
     }
   }
 }

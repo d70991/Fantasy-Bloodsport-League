@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "leagueName": "Fantasy Bloodsport League",
-  "updatedAt": "2026-12-29T06:42:47.269Z",
-  "currentWeek": 16,
+  "updatedAt": "2026-12-29T18:39:22.100Z",
+  "currentWeek": 17,
   "regularSeasonWeeks": 14,
   "playoffTeamCount": 8,
   "divisions": [
@@ -1697,7 +1697,7 @@
         "teamId": 15,
         "score": 154
       },
-      "winner": null,
+      "winner": 11,
       "playoff": true,
       "tier": "WINNERS_BRACKET"
     },
@@ -1711,7 +1711,7 @@
         "teamId": 16,
         "score": 125.5
       },
-      "winner": null,
+      "winner": 23,
       "playoff": true,
       "tier": "WINNERS_BRACKET"
     },
@@ -1725,7 +1725,7 @@
         "teamId": 20,
         "score": 133.5
       },
-      "winner": null,
+      "winner": 22,
       "playoff": true,
       "tier": "WINNERS_CONSOLATION_LADDER"
     },
@@ -1739,7 +1739,7 @@
         "teamId": 10,
         "score": 111.5
       },
-      "winner": null,
+      "winner": 12,
       "playoff": true,
       "tier": "WINNERS_CONSOLATION_LADDER"
     },
@@ -1753,7 +1753,7 @@
         "teamId": 6,
         "score": 145.5
       },
-      "winner": null,
+      "winner": 6,
       "playoff": true,
       "tier": "LOSERS_CONSOLATION_LADDER"
     },
@@ -1767,7 +1767,7 @@
         "teamId": 24,
         "score": 79.5
       },
-      "winner": null,
+      "winner": 9,
       "playoff": true,
       "tier": "LOSERS_CONSOLATION_LADDER"
     },
@@ -1780,6 +1780,104 @@
       "away": {
         "teamId": 21,
         "score": 67.5
+      },
+      "winner": 14,
+      "playoff": true,
+      "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+      "week": 17,
+      "home": {
+        "teamId": 11,
+        "score": 0
+      },
+      "away": {
+        "teamId": 23,
+        "score": 0
+      },
+      "winner": null,
+      "playoff": true,
+      "tier": "WINNERS_BRACKET"
+    },
+    {
+      "week": 17,
+      "home": {
+        "teamId": 15,
+        "score": 0
+      },
+      "away": {
+        "teamId": 16,
+        "score": 0
+      },
+      "winner": null,
+      "playoff": true,
+      "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+      "week": 17,
+      "home": {
+        "teamId": 22,
+        "score": 0
+      },
+      "away": {
+        "teamId": 12,
+        "score": 0
+      },
+      "winner": null,
+      "playoff": true,
+      "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+      "week": 17,
+      "home": {
+        "teamId": 20,
+        "score": 0
+      },
+      "away": {
+        "teamId": 10,
+        "score": 0
+      },
+      "winner": null,
+      "playoff": true,
+      "tier": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+      "week": 17,
+      "home": {
+        "teamId": 9,
+        "score": 0
+      },
+      "away": {
+        "teamId": 6,
+        "score": 0
+      },
+      "winner": null,
+      "playoff": true,
+      "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+      "week": 17,
+      "home": {
+        "teamId": 1,
+        "score": 0
+      },
+      "away": {
+        "teamId": 14,
+        "score": 0
+      },
+      "winner": null,
+      "playoff": true,
+      "tier": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+      "week": 17,
+      "home": {
+        "teamId": 4,
+        "score": 0
+      },
+      "away": {
+        "teamId": 24,
+        "score": 0
       },
       "winner": null,
       "playoff": true,
